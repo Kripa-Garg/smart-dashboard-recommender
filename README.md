@@ -4,6 +4,8 @@ VizAI Dashboard Studio is an AI-powered dashboard recommendation system that aut
 
 The project is designed to simplify exploratory data analysis by helping users quickly understand relationships, trends, and patterns in their data without manually selecting charts. It acts like a smart BI assistant that recommends suitable visualizations based on the uploaded dataset.
 
+🔗 **Live App:** https://smart-dashboard-recommender-as94ubuwjurechhc4jgqen.streamlit.app/
+
 ---
 
 ## ✨ Features
